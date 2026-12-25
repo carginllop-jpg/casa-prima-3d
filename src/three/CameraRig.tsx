@@ -19,6 +19,8 @@ const WALK_DIST = 0.05;
 const RADIUS = 0.2;
 const FOV_DOLLHOUSE = 38;
 const FOV_WALK = 68;
+/** Vistas desde dentro de una estancia: las habitaciones son estrechas y piden más ángulo. */
+const FOV_INSIDE = 58;
 
 type Look = { pos: THREE.Vector3; target: THREE.Vector3 };
 
@@ -32,7 +34,7 @@ function homeView(home: HomeData, aspect: number): Look {
   const rects = [...home.footprint, ...home.extraSlabs];
   const b = boundsOf(rects);
   const portrait = aspect < 1;
-  const dir = (portrait ? new THREE.Vector3(-0.42, 1.25, 0.72) : new THREE.Vector3(-1, 1.08, 0.42)).normalize();
+  const dir = (portrait ? new THREE.Vector3(-0.2, 1.35, 0.5) : new THREE.Vector3(-0.72, 1.4, 0.3)).normalize();
   const points = rects.flatMap((r) => [r.x0, r.x1].flatMap((x) => [r.y0, r.y1].flatMap((y) => [w(x, y, 0), w(x, y, 2.5)])));
   // Ejes de la cámara mirando a lo largo de −dir.
   const right = new THREE.Vector3(0, 1, 0).cross(dir).normalize();
@@ -242,8 +244,8 @@ export function CameraRig() {
     const dt = Math.min(dtRaw, 0.1);
     const s = useStore.getState();
 
-    // Campo de visión: más abierto a pie.
-    const fovTarget = s.mode === 'walk' ? FOV_WALK : FOV_DOLLHOUSE;
+    // Campo de visión: más abierto a pie y en las vistas interiores.
+    const fovTarget = s.mode === 'walk' ? FOV_WALK : camera.position.y < 2.3 ? FOV_INSIDE : FOV_DOLLHOUSE;
     if (Math.abs(camera.fov - fovTarget) > 0.05) {
       camera.fov += (fovTarget - camera.fov) * (1 - Math.exp(-dt * 4));
       camera.updateProjectionMatrix();

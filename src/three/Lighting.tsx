@@ -89,10 +89,10 @@ export function Lighting() {
     if (hemi.current) {
       hemi.current.color.copy(SKY_DAY).lerp(SKY_DUSK, st.dusk);
       hemi.current.groundColor.copy(GROUND_DAY).lerp(GROUND_DUSK, st.dusk);
-      const day = THREE.MathUtils.lerp(1.35, 0.75, st.dusk) * (st.elevation > -2 ? 1 : 0.5);
+      const day = THREE.MathUtils.lerp(1.35, 1.0, st.dusk) * (st.elevation > -2 ? 1 : 0.5);
       hemi.current.intensity = THREE.MathUtils.lerp(day, 0.14, b);
     }
-    scene.environmentIntensity = THREE.MathUtils.lerp(THREE.MathUtils.lerp(0.85, 0.5, st.dusk), 0.12, b);
+    scene.environmentIntensity = THREE.MathUtils.lerp(THREE.MathUtils.lerp(0.85, 0.62, st.dusk), 0.12, b);
     setLampMaterials(getMats(), lamps);
     lightRefs.current.forEach((l, i) => {
       const id = nightRooms[i]?.id ?? '';

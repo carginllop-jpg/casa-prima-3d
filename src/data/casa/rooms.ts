@@ -174,6 +174,7 @@ export const ROOMS: RoomInfo[] = [
       [2.6, 16.0],
     ],
     nightLight: [2.6, 14.9, 2.1],
+    labelAt: [2.5, 14.9],
     isoFrom: [0.75, -0.7],
   },
   {
@@ -229,6 +230,7 @@ export const ROOMS: RoomInfo[] = [
       [5.1, 8.9],
     ],
     nightLight: [4.2, 8.95, 2.1],
+    labelAt: [4.6, 8.9],
     isoFrom: [-0.4, 0.9],
   },
   {
@@ -257,7 +259,7 @@ export const ROOMS: RoomInfo[] = [
       [2.6, 8.9],
     ],
     nightLight: [2.6, 6.6, 2.1],
-    labelAt: [2.6, 7.2],
+    labelAt: [2.62, 6.9],
   },
   {
     id: 'recibidor',
@@ -275,6 +277,7 @@ export const ROOMS: RoomInfo[] = [
     views: [{ label: 'Desde la entrada', pos: [1.85, 10.4, 1.6], look: [2.75, 7.4, 1.3] }],
     downlights: [[2.45, 10.0]],
     nightLight: [2.4, 10.0, 2.1],
+    labelAt: [2.15, 10.2],
   },
   {
     id: 'lavadero',
@@ -292,6 +295,7 @@ export const ROOMS: RoomInfo[] = [
     views: [{ label: 'Desde el pasillo', pos: [2.95, 7.4, 1.6], look: [1.4, 6.85, 1.0] }],
     downlights: [[1.7, 7.0]],
     nightLight: [1.75, 7.1, 2.1],
+    labelAt: [1.35, 7.3],
     isoFrom: [0.95, 0.3],
   },
   {

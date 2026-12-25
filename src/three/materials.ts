@@ -306,7 +306,7 @@ export function setLampMaterials(mats: Mats, lamps: number) {
   mats.downlight.emissiveIntensity = 0.15 + lamps * 2.85;
   mats.ledStrip.emissiveIntensity = 0.5 + lamps * 3;
   mats.lampShade.emissiveIntensity = lamps * 1.6;
-  mats.opal.emissiveIntensity = 0.22 + lamps * 1.5;
+  mats.opal.emissiveIntensity = 0.22 + lamps * 0.85;
   mats.opalTube.emissiveIntensity = 0.1 + lamps * 2.4;
   mats.ringGlow.opacity = 0.3 + lamps * 0.55;
   mats.beam.opacity = lamps * 0.85;

@@ -7,9 +7,9 @@ import { KITCHEN } from './kitchen';
 
 export const CASA: HomeData = {
   id: 'casa',
-  name: 'Casa en 3D',
+  name: 'Toda la casa',
   subtitle: '3 habitaciones · 2 baños · terraza cubierta',
-  totalArea: '73,6 m² útiles + terraza',
+  totalArea: '73,6 m²',
   aboveStreet: ABOVE_STREET,
   walls: WALLS,
   pillars: PILLARS,

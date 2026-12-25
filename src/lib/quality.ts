@@ -14,9 +14,9 @@ export interface TierSettings {
 }
 
 export const TIERS: Record<Tier, TierSettings> = {
-  low: { dpr: [0.75, 1], shadows: false, shadowMapSize: 512, segments: 8, textureSize: 512, cityCount: 90, nightLights: 4, envResolution: 64, lodDistance: 10 },
-  medium: { dpr: [1, 1.5], shadows: true, shadowMapSize: 2048, segments: 16, textureSize: 1024, cityCount: 200, nightLights: 8, envResolution: 128, lodDistance: 20 },
-  high: { dpr: [1, 2], shadows: true, shadowMapSize: 4096, segments: 24, textureSize: 1024, cityCount: 340, nightLights: 12, envResolution: 256, lodDistance: 32 },
+  low: { dpr: [0.75, 1], shadows: false, shadowMapSize: 512, segments: 8, textureSize: 512, cityCount: 90, nightLights: 4, envResolution: 64, lodDistance: 70 },
+  medium: { dpr: [1, 1.5], shadows: true, shadowMapSize: 2048, segments: 16, textureSize: 1024, cityCount: 200, nightLights: 8, envResolution: 128, lodDistance: 70 },
+  high: { dpr: [1, 2], shadows: true, shadowMapSize: 4096, segments: 24, textureSize: 1024, cityCount: 340, nightLights: 12, envResolution: 256, lodDistance: 70 },
 };
 
 /** Estimación inicial de la potencia del dispositivo (después la ajusta PerformanceMonitor). */

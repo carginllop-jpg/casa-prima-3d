@@ -1,3 +1,5 @@
+import { useState } from 'react';
+import { useFrame } from '@react-three/fiber';
 import { Html } from '@react-three/drei';
 import { rectArea, rectCenter } from '../lib/geometry';
 import { useStore } from '../state/store';
@@ -11,7 +13,13 @@ export function RoomLabels() {
   const isolate = useStore((s) => s.isolate);
   const selectRoom = useStore((s) => s.selectRoom);
   const home = useHome();
-  if (mode !== 'dollhouse' || !show) return null;
+  // Desde dentro de una estancia, las etiquetas taparían la vista.
+  const [inside, setInside] = useState(false);
+  useFrame(({ camera }) => {
+    const now = camera.position.y < 2.3;
+    if (now !== inside) setInside(now);
+  });
+  if (mode !== 'dollhouse' || !show || inside) return null;
   return (
     <group>
       {home.roomInfo

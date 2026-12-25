@@ -1,0 +1,538 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297"><title>Plano acotado de la vivienda</title><style>
+text{font-family:Inter,"Helvetica Neue",Arial,"Liberation Sans",sans-serif;fill:#2b2621;text-anchor:middle}
+text{paint-order:stroke;stroke-linejoin:round}.name,.area,.dim-t,.ext-t{stroke:#fbf8f2;stroke-width:.9px}
+.room{fill:#fbf8f2}.wet{fill:#eee6da}.terr{fill:#eef0e8}
+.wall{fill:#3a342e}.rail{fill:#8a8178}
+.fix{fill:none;stroke:#a79c8e;stroke-width:.22}.dash{stroke:#a79c8e;stroke-width:.22;stroke-dasharray:1.2 .8}
+.win{fill:#fff;stroke:#3a342e;stroke-width:.25}.glass{stroke:#3a342e;stroke-width:.2}
+.door{fill:none;stroke:#3a342e;stroke-width:.25}
+.dim{stroke:#b4552d;stroke-width:.18}.dim.tick{stroke-width:.38}.dim-t{font-size:2.5px;fill:#b4552d;font-weight:600}.dim-t.s{font-size:2.1px}
+.ext{stroke:#4d463e;stroke-width:.18}.ext.tick{stroke-width:.38}.ext-t{font-size:2.5px;fill:#4d463e;font-weight:600}.ext-t.s{font-size:2.1px}.ext-t{stroke:#fff}
+.guide{stroke:#c9c0b4;stroke-width:.15}
+.name{font-size:3.3px;font-weight:700}.area{font-size:3px}.name.sm{font-size:2.5px}.area.sm{font-size:2.3px}.name.xs{font-size:2px}.area.xs{font-size:2px}
+.tag{font-size:2.1px;fill:#7d7265}
+.mark{fill:#fff;stroke:#4d6a57;stroke-width:.25}.mark-t{font-size:2.05px;fill:#4d6a57;font-weight:700}
+.title{font-size:6px;font-weight:700;text-anchor:start}.sub{font-size:3.2px;fill:#6f655a;text-anchor:start}
+.th{font-size:3px;font-weight:700;text-anchor:start}.td{font-size:3px;text-anchor:start}.r{text-anchor:end}
+.note{font-size:2.8px;fill:#6f655a;text-anchor:start}.rule{stroke:#3a342e;stroke-width:.25}</style><rect width="420" height="297" fill="#fff"/><rect class="room" x="188.17" y="55.33" width="41.50" height="39.83" data-id="cocina"/>
+<rect class="room" x="204.67" y="95.17" width="20.33" height="10.33" data-id="cocina"/>
+<rect class="room" x="229.67" y="55.33" width="39.67" height="45.83" data-id="comedor"/>
+<rect class="room" x="227.17" y="95.17" width="2.50" height="6.00" data-id="comedor"/>
+<rect class="room" x="269.33" y="55.33" width="50.83" height="45.83" data-id="salon"/>
+<rect class="room" x="257.50" y="112.33" width="62.67" height="45.67" data-id="dormitorio1"/>
+<rect class="room" x="247.83" y="112.33" width="9.67" height="17.17" data-id="dormitorio1"/>
+<rect class="room" x="250.50" y="102.50" width="60.83" height="9.83" data-id="dormitorio1"/>
+<rect class="wet" x="217.00" y="131.33" width="38.83" height="25.00" data-id="bano1"/>
+<rect class="room" x="190.83" y="124.00" width="24.00" height="12.67" data-id="lavadero"/>
+<rect class="room" x="164.50" y="107.17" width="81.33" height="15.00" data-id="distribuidor"/>
+<rect class="room" x="216.83" y="122.17" width="29.00" height="7.33" data-id="distribuidor"/>
+<rect class="room" x="227.17" y="101.17" width="18.67" height="6.00" data-id="distribuidor"/>
+<rect class="room" x="166.17" y="122.17" width="22.67" height="9.33" data-id="distribuidor"/>
+<rect class="room" x="140.67" y="107.17" width="23.83" height="24.00" data-id="recibidor"/>
+<rect class="wet" x="158.50" y="67.00" width="26.67" height="38.50" data-id="bano2"/>
+<rect class="room" x="40.17" y="97.17" width="54.17" height="38.83" data-id="dormitorio2"/>
+<rect class="room" x="94.33" y="108.83" width="44.33" height="17.67" data-id="dormitorio2"/>
+<rect class="room" x="97.83" y="126.50" width="37.83" height="9.50" data-id="dormitorio2"/>
+<rect class="room" x="98.83" y="55.33" width="57.50" height="42.00" data-id="dormitorio3"/>
+<rect class="room" x="140.67" y="97.33" width="15.67" height="8.17" data-id="dormitorio3"/>
+<rect class="room" x="106.83" y="97.33" width="31.17" height="9.50" data-id="dormitorio3"/>
+<rect class="terr" x="326.00" y="118.33" width="39.83" height="63.33" data-id="terraza"/>
+<rect class="terr" x="326.00" y="54.00" width="33.33" height="64.33" data-id="terraza"/>
+<rect class="fix" x="219.33" y="55.33" width="10.00" height="10.33" />
+<text class="tag" x="224.33" y="61.30">LV</text>
+<rect class="fix" x="208.50" y="55.33" width="10.83" height="10.33" />
+<rect class="fix" x="210.92" y="58.10" width="6" height="4.8" rx="0.8"/>
+<rect class="fix" x="198.50" y="55.33" width="10.00" height="10.33" />
+<rect class="fix" x="188.17" y="55.33" width="10.33" height="10.33" />
+<rect class="fix" x="188.17" y="85.50" width="10.33" height="9.67" />
+<rect class="fix" x="188.17" y="75.50" width="10.33" height="10.00" />
+<circle class="fix" cx="191.63" cy="78.80" r="1.3"/>
+<circle class="fix" cx="195.03" cy="78.80" r="1"/>
+<circle class="fix" cx="191.63" cy="82.20" r="1"/>
+<circle class="fix" cx="195.03" cy="82.20" r="1.3"/>
+<rect class="fix" x="188.17" y="65.67" width="10.33" height="9.83" />
+<rect class="fix" x="214.83" y="95.50" width="10.17" height="10.00" />
+<text class="tag" x="219.92" y="101.30">H</text>
+<rect class="fix" x="204.67" y="95.50" width="10.17" height="10.00" />
+<text class="tag" x="209.75" y="101.30">F</text>
+<rect class="fix" x="280.83" y="102.50" width="30.50" height="9.83" />
+<line class="dash" x1="311.33" y1="107.42" x2="280.83" y2="107.42"/>
+<rect class="fix" x="250.50" y="102.50" width="30.33" height="9.83" />
+<line class="dash" x1="280.83" y1="107.42" x2="250.50" y2="107.42"/>
+<rect class="fix" x="97.83" y="126.50" width="37.83" height="9.50" />
+<line class="dash" x1="135.67" y1="131.25" x2="97.83" y2="131.25"/>
+<rect class="fix" x="106.83" y="97.33" width="31.17" height="9.50" />
+<line class="dash" x1="138.00" y1="102.08" x2="106.83" y2="102.08"/>
+<rect class="fix" x="166.17" y="122.17" width="22.67" height="9.33" />
+<line class="dash" x1="188.83" y1="126.83" x2="166.17" y2="126.83"/>
+<rect class="fix" x="204.33" y="126.50" width="10.00" height="10.00" />
+<circle class="fix" cx="209.33" cy="131.50" r="2.6"/>
+<text class="tag" x="209.33" y="132.30">L</text>
+<rect class="fix" x="241.17" y="148.67" width="13.33" height="7.67" />
+<ellipse class="fix" cx="247.83" cy="152.50" rx="2.9" ry="2.2"/>
+<rect class="fix" x="232.17" y="147.33" width="6.00" height="9.00" />
+<ellipse class="fix" cx="235.17" cy="151.83" rx="1.9" ry="2.7"/>
+<rect class="fix" x="217.00" y="131.33" width="11.67" height="25.00" />
+<line class="fix" x1="228.67" y1="156.33" x2="217.00" y2="131.33"/>
+<line class="fix" x1="217.00" y1="156.33" x2="228.67" y2="131.33"/>
+<rect class="fix" x="177.50" y="90.67" width="7.67" height="13.33" />
+<ellipse class="fix" cx="181.33" cy="97.33" rx="2.9" ry="2.2"/>
+<rect class="fix" x="176.17" y="81.33" width="9.00" height="6.00" />
+<ellipse class="fix" cx="180.67" cy="84.33" rx="1.9" ry="2.7"/>
+<rect class="fix" x="158.50" y="67.00" width="26.67" height="11.67" />
+<line class="fix" x1="185.17" y1="78.67" x2="158.50" y2="67.00"/>
+<line class="fix" x1="158.50" y1="78.67" x2="185.17" y2="67.00"/>
+<rect class="wall" x="320.17" y="147.00" width="5.83" height="13.67" />
+<rect class="wall" x="320.17" y="95.00" width="5.83" height="30.33" />
+<rect class="wall" x="320.17" y="52.83" width="5.83" height="3.17" />
+<rect class="wall" x="98.83" y="52.83" width="221.33" height="2.50" />
+<rect class="wall" x="257.50" y="158.00" width="62.67" height="2.67" />
+<rect class="wall" x="214.83" y="156.33" width="42.67" height="4.33" />
+<rect class="wall" x="188.83" y="136.67" width="26.00" height="2.00" />
+<rect class="wall" x="164.50" y="131.50" width="24.33" height="2.00" />
+<rect class="wall" x="156.17" y="131.17" width="8.33" height="2.33" />
+<rect class="wall" x="140.67" y="131.17" width="1.17" height="2.33" />
+<rect class="wall" x="38.00" y="136.00" width="102.67" height="2.17" />
+<rect class="wall" x="38.00" y="91.33" width="2.17" height="44.67" />
+<rect class="wall" x="75.17" y="91.33" width="17.83" height="5.83" />
+<rect class="wall" x="40.17" y="91.33" width="13.33" height="5.83" />
+<rect class="wall" x="93.00" y="84.33" width="5.83" height="12.83" />
+<rect class="wall" x="93.00" y="52.83" width="5.83" height="9.83" />
+<rect class="wall" x="326.00" y="52.00" width="33.33" height="2.00" />
+<rect class="wall" x="326.00" y="181.67" width="39.83" height="2.00" />
+<rect class="wall" x="323.83" y="160.67" width="2.17" height="21.00" />
+<rect class="wall" x="245.83" y="101.17" width="74.33" height="1.33" />
+<rect class="wall" x="245.83" y="102.50" width="4.67" height="9.83" />
+<rect class="wall" x="245.83" y="128.00" width="2.00" height="1.50" />
+<rect class="wall" x="245.83" y="112.33" width="2.00" height="3.17" />
+<rect class="wall" x="255.83" y="146.33" width="1.67" height="10.00" />
+<rect class="wall" x="255.83" y="131.33" width="1.67" height="2.67" />
+<rect class="wall" x="217.00" y="129.50" width="40.50" height="1.83" />
+<rect class="wall" x="214.83" y="129.50" width="2.17" height="26.83" />
+<rect class="wall" x="214.83" y="122.17" width="2.00" height="7.33" />
+<rect class="wall" x="214.17" y="122.17" width="0.67" height="1.83" />
+<rect class="wall" x="190.83" y="122.17" width="0.67" height="1.83" />
+<rect class="wall" x="188.83" y="122.17" width="2.00" height="14.50" />
+<rect class="wall" x="164.50" y="122.17" width="1.67" height="9.33" />
+<rect class="wall" x="225.00" y="95.17" width="2.17" height="12.00" />
+<rect class="wall" x="204.67" y="105.50" width="20.33" height="1.67" />
+<rect class="wall" x="188.17" y="95.17" width="16.50" height="12.00" />
+<rect class="wall" x="185.17" y="55.33" width="3.00" height="51.83" />
+<rect class="wall" x="173.50" y="105.50" width="11.67" height="1.67" />
+<rect class="wall" x="158.50" y="105.50" width="2.00" height="1.67" />
+<rect class="wall" x="158.50" y="55.33" width="26.67" height="11.67" />
+<rect class="wall" x="156.33" y="55.33" width="2.17" height="51.83" />
+<rect class="wall" x="154.83" y="105.50" width="1.50" height="1.67" />
+<rect class="wall" x="140.67" y="105.50" width="1.17" height="1.67" />
+<rect class="wall" x="138.00" y="97.33" width="2.67" height="11.50" />
+<rect class="wall" x="106.83" y="106.83" width="31.17" height="2.00" />
+<rect class="wall" x="94.33" y="97.17" width="12.50" height="11.67" />
+<rect class="wall" x="138.67" y="123.67" width="2.00" height="12.33" />
+<rect class="wall" x="138.67" y="108.83" width="2.00" height="1.83" />
+<rect class="wall" x="135.67" y="126.50" width="3.00" height="9.50" />
+<rect class="wall" x="94.33" y="126.50" width="3.50" height="9.50" />
+<rect class="wall" x="311.33" y="102.50" width="8.83" height="9.83" />
+<rect class="rail" x="365.83" y="117.50" width="0.83" height="64.17" />
+<rect class="rail" x="359.33" y="117.50" width="6.50" height="0.83" />
+<rect class="rail" x="359.33" y="54.00" width="0.83" height="63.50" />
+<rect class="win" x="320.17" y="125.33" width="5.83" height="21.67" />
+<line class="glass" x1="323.55" y1="147.00" x2="323.55" y2="125.33"/>
+<line class="glass" x1="322.62" y1="147.00" x2="322.62" y2="125.33"/>
+<rect class="win" x="320.17" y="56.00" width="5.83" height="39.00" />
+<line class="glass" x1="323.55" y1="95.00" x2="323.55" y2="56.00"/>
+<line class="glass" x1="322.62" y1="95.00" x2="322.62" y2="56.00"/>
+<path class="door" d="M 141.83 131.17 L 141.83 116.83 A 14.33 14.33 0 0 1 156.17 131.17"/>
+<rect class="win" x="53.50" y="91.33" width="21.67" height="5.83" />
+<line class="glass" x1="75.17" y1="94.72" x2="53.50" y2="94.72"/>
+<line class="glass" x1="75.17" y1="93.78" x2="53.50" y2="93.78"/>
+<rect class="win" x="93.00" y="62.67" width="5.83" height="21.67" />
+<line class="glass" x1="96.38" y1="84.33" x2="96.38" y2="62.67"/>
+<line class="glass" x1="95.45" y1="84.33" x2="95.45" y2="62.67"/>
+<path class="door" d="M 247.83 115.50 L 260.33 115.50 A 12.50 12.50 0 0 1 247.83 128.00"/>
+<path class="door" d="M 255.83 134.00 L 243.50 134.00 A 12.33 12.33 0 0 0 255.83 146.33"/>
+<line class="dash" x1="214.17" y1="123.08" x2="191.50" y2="123.08"/>
+<path class="door" d="M 160.50 105.50 L 160.50 92.50 A 13.00 13.00 0 0 1 173.50 105.50"/>
+<path class="door" d="M 154.83 105.50 L 154.83 92.50 A 13.00 13.00 0 0 0 141.83 105.50"/>
+<path class="door" d="M 138.67 110.67 L 125.67 110.67 A 13.00 13.00 0 0 0 138.67 123.67"/>
+<circle class="mark" cx="329.33" cy="136.17" r="2.1"/>
+<text class="mark-t" x="329.33" y="136.92">V1</text>
+<circle class="mark" cx="329.33" cy="69.67" r="2.1"/>
+<text class="mark-t" x="329.33" y="70.42">V2</text>
+<circle class="mark" cx="64.33" cy="88.00" r="2.1"/>
+<text class="mark-t" x="64.33" y="88.75">V3</text>
+<circle class="mark" cx="89.67" cy="73.50" r="2.1"/>
+<text class="mark-t" x="89.67" y="74.25">V4</text>
+<circle class="mark" cx="146.50" cy="126.67" r="2.1"/>
+<text class="mark-t" x="146.50" y="127.42">P1</text>
+<circle class="mark" cx="251.83" cy="120.00" r="2.1"/>
+<text class="mark-t" x="251.83" y="120.75">P2</text>
+<circle class="mark" cx="251.50" cy="138.50" r="2.1"/>
+<text class="mark-t" x="251.50" y="139.25">P3</text>
+<circle class="mark" cx="165.17" cy="101.00" r="2.1"/>
+<text class="mark-t" x="165.17" y="101.75">P4</text>
+<circle class="mark" cx="150.17" cy="101.00" r="2.1"/>
+<text class="mark-t" x="150.17" y="101.75">P5</text>
+<circle class="mark" cx="133.83" cy="115.33" r="2.1"/>
+<text class="mark-t" x="133.83" y="116.08">P6</text>
+<text class="name" x="266.83" y="78.83">Salón comedor cocina</text>
+<text class="area" x="266.83" y="82.43">21,69 m²</text>
+<text class="name" x="287.67" y="128.83">Habitación 1</text>
+<text class="area" x="287.67" y="132.43">13,05 m²</text>
+<text class="name" x="68.50" y="112.17">Habitación 2</text>
+<text class="area" x="68.50" y="115.77">11,69 m²</text>
+<text class="name" x="124.33" y="70.50">Habitación 3</text>
+<text class="area" x="124.33" y="74.10">10,22 m²</text>
+<text class="name sm" x="236.83" y="138.67">Baño 1</text>
+<text class="area sm" x="236.83" y="141.37">3,50 m²</text>
+<text class="name sm" x="169.17" y="84.33">Baño 2</text>
+<text class="area sm" x="169.17" y="87.03">3,70 m²</text>
+<text class="name sm" x="205.17" y="112.67">Pasillo</text>
+<text class="area sm" x="205.17" y="115.37">6,32 m²</text>
+<text class="name sm" x="152.50" y="110.33">Recibidor</text>
+<text class="area sm" x="152.50" y="113.03">2,06 m²</text>
+<text class="name xs" x="195.83" y="129.00">Lavadero</text>
+<text class="area xs" x="195.83" y="131.70">1,09 m²</text>
+<text class="name" x="343.17" y="101.33">Terraza cubierta</text>
+<text class="area" x="343.17" y="104.93">16,80 m²</text>
+<line class="dim" x1="314.83" y1="101.17" x2="314.83" y2="55.33"/>
+<line class="dim tick" x1="313.93" y1="102.07" x2="315.73" y2="100.27"/>
+<line class="dim tick" x1="313.93" y1="56.23" x2="315.73" y2="54.43"/>
+<text class="dim-t" x="314.03" y="78.25" transform="rotate(-90 314.03 78.25)">2,75</text>
+<line class="dim" x1="232.83" y1="95.17" x2="232.83" y2="65.67"/>
+<line class="dim tick" x1="231.93" y1="96.07" x2="233.73" y2="94.27"/>
+<line class="dim tick" x1="231.93" y1="66.57" x2="233.73" y2="64.77"/>
+<text class="dim-t" x="232.03" y="80.42" transform="rotate(-90 232.03 80.42)">1,77</text>
+<line class="dim" x1="315.17" y1="158.00" x2="315.17" y2="112.33"/>
+<line class="dim tick" x1="314.27" y1="158.90" x2="316.07" y2="157.10"/>
+<line class="dim tick" x1="314.27" y1="113.23" x2="316.07" y2="111.43"/>
+<text class="dim-t" x="314.37" y="135.17" transform="rotate(-90 314.37 135.17)">2,74</text>
+<line class="dim" x1="320.17" y1="150.50" x2="257.50" y2="150.50"/>
+<line class="dim tick" x1="319.27" y1="151.40" x2="321.07" y2="149.60"/>
+<line class="dim tick" x1="256.60" y1="151.40" x2="258.40" y2="149.60"/>
+<text class="dim-t" x="288.83" y="149.70">3,76</text>
+<line class="dim" x1="306.50" y1="112.33" x2="306.50" y2="102.50"/>
+<line class="dim tick" x1="305.60" y1="113.23" x2="307.40" y2="111.43"/>
+<line class="dim tick" x1="305.60" y1="103.40" x2="307.40" y2="101.60"/>
+<text class="dim-t" x="305.70" y="107.42" transform="rotate(-90 305.70 107.42)">0,59</text>
+<line class="dim" x1="311.33" y1="109.67" x2="250.50" y2="109.67"/>
+<line class="dim tick" x1="310.43" y1="110.57" x2="312.23" y2="108.77"/>
+<line class="dim tick" x1="249.60" y1="110.57" x2="251.40" y2="108.77"/>
+<text class="dim-t" x="280.92" y="108.87">3,65</text>
+<line class="dim" x1="230.00" y1="156.33" x2="230.00" y2="131.33"/>
+<line class="dim tick" x1="229.10" y1="157.23" x2="230.90" y2="155.43"/>
+<line class="dim tick" x1="229.10" y1="132.23" x2="230.90" y2="130.43"/>
+<text class="dim-t" x="229.20" y="143.83" transform="rotate(-90 229.20 143.83)">1,50</text>
+<line class="dim" x1="255.83" y1="146.50" x2="217.00" y2="146.50"/>
+<line class="dim tick" x1="254.93" y1="147.40" x2="256.73" y2="145.60"/>
+<line class="dim tick" x1="216.10" y1="147.40" x2="217.90" y2="145.60"/>
+<text class="dim-t" x="236.42" y="145.70">2,33</text>
+<line class="dim" x1="160.83" y1="105.50" x2="160.83" y2="67.00"/>
+<line class="dim tick" x1="159.93" y1="106.40" x2="161.73" y2="104.60"/>
+<line class="dim tick" x1="159.93" y1="67.90" x2="161.73" y2="66.10"/>
+<text class="dim-t" x="160.03" y="86.25" transform="rotate(-90 160.03 86.25)">2,31</text>
+<line class="dim" x1="187.17" y1="122.17" x2="187.17" y2="107.17"/>
+<line class="dim tick" x1="186.27" y1="123.07" x2="188.07" y2="121.27"/>
+<line class="dim tick" x1="186.27" y1="108.07" x2="188.07" y2="106.27"/>
+<text class="dim-t" x="186.37" y="114.67" transform="rotate(-90 186.37 114.67)">0,90</text>
+<line class="dim" x1="221.83" y1="129.50" x2="221.83" y2="107.17"/>
+<line class="dim tick" x1="220.93" y1="130.40" x2="222.73" y2="128.60"/>
+<line class="dim tick" x1="220.93" y1="108.07" x2="222.73" y2="106.27"/>
+<text class="dim-t" x="221.03" y="118.33" transform="rotate(-90 221.03 118.33)">1,34</text>
+<line class="dim" x1="245.83" y1="104.17" x2="227.17" y2="104.17"/>
+<line class="dim tick" x1="244.93" y1="105.07" x2="246.73" y2="103.27"/>
+<line class="dim tick" x1="226.27" y1="105.07" x2="228.07" y2="103.27"/>
+<text class="dim-t" x="236.50" y="103.37">1,12</text>
+<line class="dim" x1="162.83" y1="131.17" x2="162.83" y2="107.17"/>
+<line class="dim tick" x1="161.93" y1="132.07" x2="163.73" y2="130.27"/>
+<line class="dim tick" x1="161.93" y1="108.07" x2="163.73" y2="106.27"/>
+<text class="dim-t" x="162.03" y="119.17" transform="rotate(-90 162.03 119.17)">1,44</text>
+<line class="dim" x1="164.50" y1="117.83" x2="140.67" y2="117.83"/>
+<line class="dim tick" x1="163.60" y1="118.73" x2="165.40" y2="116.93"/>
+<line class="dim tick" x1="139.77" y1="118.73" x2="141.57" y2="116.93"/>
+<text class="dim-t" x="152.58" y="117.03">1,43</text>
+<line class="dim" x1="203.67" y1="136.67" x2="203.67" y2="124.00"/>
+<line class="dim tick" x1="202.77" y1="137.57" x2="204.57" y2="135.77"/>
+<line class="dim tick" x1="202.77" y1="124.90" x2="204.57" y2="123.10"/>
+<text class="dim-t" x="202.87" y="130.33" transform="rotate(-90 202.87 130.33)">0,76</text>
+<line class="dim" x1="188.83" y1="129.67" x2="166.17" y2="129.67"/>
+<line class="dim tick" x1="187.93" y1="130.57" x2="189.73" y2="128.77"/>
+<line class="dim tick" x1="165.27" y1="130.57" x2="167.07" y2="128.77"/>
+<text class="dim-t" x="177.50" y="128.87">1,36</text>
+<line class="dim" x1="115.17" y1="126.50" x2="115.17" y2="108.83"/>
+<line class="dim tick" x1="114.27" y1="127.40" x2="116.07" y2="125.60"/>
+<line class="dim tick" x1="114.27" y1="109.73" x2="116.07" y2="107.93"/>
+<text class="dim-t" x="114.37" y="117.67" transform="rotate(-90 114.37 117.67)">1,06</text>
+<line class="dim" x1="135.67" y1="134.17" x2="97.83" y2="134.17"/>
+<line class="dim tick" x1="134.77" y1="135.07" x2="136.57" y2="133.27"/>
+<line class="dim tick" x1="96.93" y1="135.07" x2="98.73" y2="133.27"/>
+<text class="dim-t" x="116.75" y="133.37">2,27</text>
+<line class="dim" x1="87.67" y1="136.00" x2="87.67" y2="97.17"/>
+<line class="dim tick" x1="86.77" y1="136.90" x2="88.57" y2="135.10"/>
+<line class="dim tick" x1="86.77" y1="98.07" x2="88.57" y2="96.27"/>
+<text class="dim-t" x="86.87" y="116.58" transform="rotate(-90 86.87 116.58)">2,33</text>
+<line class="dim" x1="94.33" y1="131.00" x2="40.17" y2="131.00"/>
+<line class="dim tick" x1="93.43" y1="131.90" x2="95.23" y2="130.10"/>
+<line class="dim tick" x1="39.27" y1="131.90" x2="41.07" y2="130.10"/>
+<text class="dim-t" x="67.25" y="130.20">3,25</text>
+<line class="dim" x1="137.67" y1="97.33" x2="137.67" y2="55.33"/>
+<line class="dim tick" x1="136.77" y1="98.23" x2="138.57" y2="96.43"/>
+<line class="dim tick" x1="136.77" y1="56.23" x2="138.57" y2="54.43"/>
+<text class="dim-t" x="136.87" y="76.33" transform="rotate(-90 136.87 76.33)">2,52</text>
+<line class="dim" x1="156.33" y1="89.33" x2="98.83" y2="89.33"/>
+<line class="dim tick" x1="155.43" y1="90.23" x2="157.23" y2="88.43"/>
+<line class="dim tick" x1="97.93" y1="90.23" x2="99.73" y2="88.43"/>
+<text class="dim-t" x="127.58" y="88.53">3,45</text>
+<line class="dim" x1="138.00" y1="105.00" x2="106.83" y2="105.00"/>
+<line class="dim tick" x1="137.10" y1="105.90" x2="138.90" y2="104.10"/>
+<line class="dim tick" x1="105.93" y1="105.90" x2="107.73" y2="104.10"/>
+<text class="dim-t" x="122.42" y="104.20">1,87</text>
+<line class="guide" x1="359.33" y1="51.00" x2="359.33" y2="40.17"/>
+<line class="guide" x1="326.00" y1="51.00" x2="326.00" y2="40.17"/>
+<line class="guide" x1="320.17" y1="51.00" x2="320.17" y2="40.17"/>
+<line class="guide" x1="188.17" y1="51.00" x2="188.17" y2="40.17"/>
+<line class="guide" x1="185.17" y1="51.00" x2="185.17" y2="40.17"/>
+<line class="guide" x1="158.50" y1="51.00" x2="158.50" y2="40.17"/>
+<line class="guide" x1="156.33" y1="51.00" x2="156.33" y2="40.17"/>
+<line class="guide" x1="98.83" y1="51.00" x2="98.83" y2="40.17"/>
+<line class="guide" x1="93.00" y1="51.00" x2="93.00" y2="40.17"/>
+<line class="ext" x1="359.33" y1="42.17" x2="326.00" y2="42.17"/>
+<line class="ext tick" x1="358.43" y1="43.07" x2="360.23" y2="41.27"/>
+<line class="ext tick" x1="325.10" y1="43.07" x2="326.90" y2="41.27"/>
+<text class="ext-t" x="342.67" y="41.37">2,00</text>
+<line class="ext" x1="326.00" y1="42.17" x2="320.17" y2="42.17"/>
+<line class="ext tick" x1="325.10" y1="43.07" x2="326.90" y2="41.27"/>
+<line class="ext tick" x1="319.27" y1="43.07" x2="321.07" y2="41.27"/>
+<text class="ext-t s" x="323.08" y="41.37">0,35</text>
+<line class="ext" x1="320.17" y1="42.17" x2="188.17" y2="42.17"/>
+<line class="ext tick" x1="319.27" y1="43.07" x2="321.07" y2="41.27"/>
+<line class="ext tick" x1="187.27" y1="43.07" x2="189.07" y2="41.27"/>
+<text class="ext-t" x="254.17" y="41.37">7,92</text>
+<line class="ext" x1="188.17" y1="42.17" x2="185.17" y2="42.17"/>
+<line class="ext tick" x1="187.27" y1="43.07" x2="189.07" y2="41.27"/>
+<line class="ext tick" x1="184.27" y1="43.07" x2="186.07" y2="41.27"/>
+<text class="ext-t s" x="186.67" y="45.07">0,18</text>
+<line class="ext" x1="185.17" y1="42.17" x2="158.50" y2="42.17"/>
+<line class="ext tick" x1="184.27" y1="43.07" x2="186.07" y2="41.27"/>
+<line class="ext tick" x1="157.60" y1="43.07" x2="159.40" y2="41.27"/>
+<text class="ext-t" x="171.83" y="41.37">1,60</text>
+<line class="ext" x1="158.50" y1="42.17" x2="156.33" y2="42.17"/>
+<line class="ext tick" x1="157.60" y1="43.07" x2="159.40" y2="41.27"/>
+<line class="ext tick" x1="155.43" y1="43.07" x2="157.23" y2="41.27"/>
+<text class="ext-t s" x="157.42" y="45.07">0,13</text>
+<line class="ext" x1="156.33" y1="42.17" x2="98.83" y2="42.17"/>
+<line class="ext tick" x1="155.43" y1="43.07" x2="157.23" y2="41.27"/>
+<line class="ext tick" x1="97.93" y1="43.07" x2="99.73" y2="41.27"/>
+<text class="ext-t" x="127.58" y="41.37">3,45</text>
+<line class="ext" x1="98.83" y1="42.17" x2="93.00" y2="42.17"/>
+<line class="ext tick" x1="97.93" y1="43.07" x2="99.73" y2="41.27"/>
+<line class="ext tick" x1="92.10" y1="43.07" x2="93.90" y2="41.27"/>
+<text class="ext-t s" x="95.92" y="41.37">0,35</text>
+<line class="ext" x1="359.33" y1="33.83" x2="93.00" y2="33.83"/>
+<line class="ext tick" x1="358.43" y1="34.73" x2="360.23" y2="32.93"/>
+<line class="ext tick" x1="92.10" y1="34.73" x2="93.90" y2="32.93"/>
+<text class="ext-t" x="226.17" y="33.03">15,98</text>
+<line class="guide" x1="365.83" y1="185.00" x2="365.83" y2="192.50"/>
+<line class="guide" x1="326.00" y1="185.00" x2="326.00" y2="192.50"/>
+<line class="guide" x1="320.17" y1="162.00" x2="320.17" y2="192.50"/>
+<line class="guide" x1="257.50" y1="162.00" x2="257.50" y2="192.50"/>
+<line class="guide" x1="255.83" y1="162.00" x2="255.83" y2="192.50"/>
+<line class="guide" x1="217.00" y1="162.00" x2="217.00" y2="192.50"/>
+<line class="guide" x1="214.83" y1="162.00" x2="214.83" y2="192.50"/>
+<line class="guide" x1="190.83" y1="140.00" x2="190.83" y2="192.50"/>
+<line class="guide" x1="188.83" y1="140.00" x2="188.83" y2="192.50"/>
+<line class="guide" x1="166.17" y1="140.00" x2="166.17" y2="192.50"/>
+<line class="guide" x1="164.50" y1="139.67" x2="164.50" y2="192.50"/>
+<line class="guide" x1="140.67" y1="139.67" x2="140.67" y2="192.50"/>
+<line class="guide" x1="138.67" y1="139.67" x2="138.67" y2="192.50"/>
+<line class="guide" x1="94.33" y1="139.67" x2="94.33" y2="192.50"/>
+<line class="guide" x1="40.17" y1="139.67" x2="40.17" y2="192.50"/>
+<line class="guide" x1="38.00" y1="139.67" x2="38.00" y2="192.50"/>
+<line class="ext" x1="365.83" y1="190.50" x2="326.00" y2="190.50"/>
+<line class="ext tick" x1="364.93" y1="191.40" x2="366.73" y2="189.60"/>
+<line class="ext tick" x1="325.10" y1="191.40" x2="326.90" y2="189.60"/>
+<text class="ext-t" x="345.92" y="189.70">2,39</text>
+<line class="ext" x1="326.00" y1="190.50" x2="320.17" y2="190.50"/>
+<line class="ext tick" x1="325.10" y1="191.40" x2="326.90" y2="189.60"/>
+<line class="ext tick" x1="319.27" y1="191.40" x2="321.07" y2="189.60"/>
+<text class="ext-t s" x="323.08" y="189.70">0,35</text>
+<line class="ext" x1="320.17" y1="190.50" x2="257.50" y2="190.50"/>
+<line class="ext tick" x1="319.27" y1="191.40" x2="321.07" y2="189.60"/>
+<line class="ext tick" x1="256.60" y1="191.40" x2="258.40" y2="189.60"/>
+<text class="ext-t" x="288.83" y="189.70">3,76</text>
+<line class="ext" x1="257.50" y1="190.50" x2="255.83" y2="190.50"/>
+<line class="ext tick" x1="256.60" y1="191.40" x2="258.40" y2="189.60"/>
+<line class="ext tick" x1="254.93" y1="191.40" x2="256.73" y2="189.60"/>
+<text class="ext-t s" x="256.67" y="193.40">0,10</text>
+<line class="ext" x1="255.83" y1="190.50" x2="217.00" y2="190.50"/>
+<line class="ext tick" x1="254.93" y1="191.40" x2="256.73" y2="189.60"/>
+<line class="ext tick" x1="216.10" y1="191.40" x2="217.90" y2="189.60"/>
+<text class="ext-t" x="236.42" y="189.70">2,33</text>
+<line class="ext" x1="217.00" y1="190.50" x2="214.83" y2="190.50"/>
+<line class="ext tick" x1="216.10" y1="191.40" x2="217.90" y2="189.60"/>
+<line class="ext tick" x1="213.93" y1="191.40" x2="215.73" y2="189.60"/>
+<text class="ext-t s" x="215.92" y="193.40">0,13</text>
+<line class="ext" x1="214.83" y1="190.50" x2="190.83" y2="190.50"/>
+<line class="ext tick" x1="213.93" y1="191.40" x2="215.73" y2="189.60"/>
+<line class="ext tick" x1="189.93" y1="191.40" x2="191.73" y2="189.60"/>
+<text class="ext-t" x="202.83" y="189.70">1,44</text>
+<line class="ext" x1="190.83" y1="190.50" x2="188.83" y2="190.50"/>
+<line class="ext tick" x1="189.93" y1="191.40" x2="191.73" y2="189.60"/>
+<line class="ext tick" x1="187.93" y1="191.40" x2="189.73" y2="189.60"/>
+<text class="ext-t s" x="189.83" y="193.40">0,12</text>
+<line class="ext" x1="188.83" y1="190.50" x2="166.17" y2="190.50"/>
+<line class="ext tick" x1="187.93" y1="191.40" x2="189.73" y2="189.60"/>
+<line class="ext tick" x1="165.27" y1="191.40" x2="167.07" y2="189.60"/>
+<text class="ext-t" x="177.50" y="189.70">1,36</text>
+<line class="ext" x1="166.17" y1="190.50" x2="164.50" y2="190.50"/>
+<line class="ext tick" x1="165.27" y1="191.40" x2="167.07" y2="189.60"/>
+<line class="ext tick" x1="163.60" y1="191.40" x2="165.40" y2="189.60"/>
+<text class="ext-t s" x="165.33" y="193.40">0,10</text>
+<line class="ext" x1="164.50" y1="190.50" x2="140.67" y2="190.50"/>
+<line class="ext tick" x1="163.60" y1="191.40" x2="165.40" y2="189.60"/>
+<line class="ext tick" x1="139.77" y1="191.40" x2="141.57" y2="189.60"/>
+<text class="ext-t" x="152.58" y="189.70">1,43</text>
+<line class="ext" x1="140.67" y1="190.50" x2="138.67" y2="190.50"/>
+<line class="ext tick" x1="139.77" y1="191.40" x2="141.57" y2="189.60"/>
+<line class="ext tick" x1="137.77" y1="191.40" x2="139.57" y2="189.60"/>
+<text class="ext-t s" x="139.67" y="193.40">0,12</text>
+<line class="ext" x1="138.67" y1="190.50" x2="94.33" y2="190.50"/>
+<line class="ext tick" x1="137.77" y1="191.40" x2="139.57" y2="189.60"/>
+<line class="ext tick" x1="93.43" y1="191.40" x2="95.23" y2="189.60"/>
+<text class="ext-t" x="116.50" y="189.70">2,66</text>
+<line class="ext" x1="94.33" y1="190.50" x2="40.17" y2="190.50"/>
+<line class="ext tick" x1="93.43" y1="191.40" x2="95.23" y2="189.60"/>
+<line class="ext tick" x1="39.27" y1="191.40" x2="41.07" y2="189.60"/>
+<text class="ext-t" x="67.25" y="189.70">3,25</text>
+<line class="ext" x1="40.17" y1="190.50" x2="38.00" y2="190.50"/>
+<line class="ext tick" x1="39.27" y1="191.40" x2="41.07" y2="189.60"/>
+<line class="ext tick" x1="37.10" y1="191.40" x2="38.90" y2="189.60"/>
+<text class="ext-t s" x="39.08" y="193.40">0,13</text>
+<line class="ext" x1="365.83" y1="199.67" x2="38.00" y2="199.67"/>
+<line class="ext tick" x1="364.93" y1="200.57" x2="366.73" y2="198.77"/>
+<line class="ext tick" x1="37.10" y1="200.57" x2="38.90" y2="198.77"/>
+<text class="ext-t" x="201.92" y="198.87">19,67</text>
+<line class="guide" x1="367.83" y1="181.67" x2="375.50" y2="181.67"/>
+<line class="guide" x1="367.83" y1="118.33" x2="375.50" y2="118.33"/>
+<line class="guide" x1="367.83" y1="54.00" x2="375.50" y2="54.00"/>
+<line class="ext" x1="373.50" y1="181.67" x2="373.50" y2="118.33"/>
+<line class="ext tick" x1="372.60" y1="182.57" x2="374.40" y2="180.77"/>
+<line class="ext tick" x1="372.60" y1="119.23" x2="374.40" y2="117.43"/>
+<text class="ext-t" x="372.70" y="150.00" transform="rotate(-90 372.70 150.00)">3,80</text>
+<line class="ext" x1="373.50" y1="118.33" x2="373.50" y2="54.00"/>
+<line class="ext tick" x1="372.60" y1="119.23" x2="374.40" y2="117.43"/>
+<line class="ext tick" x1="372.60" y1="54.90" x2="374.40" y2="53.10"/>
+<text class="ext-t" x="372.70" y="86.17" transform="rotate(-90 372.70 86.17)">3,86</text>
+<line class="ext" x1="381.83" y1="181.67" x2="381.83" y2="54.00"/>
+<line class="ext tick" x1="380.93" y1="182.57" x2="382.73" y2="180.77"/>
+<line class="ext tick" x1="380.93" y1="54.90" x2="382.73" y2="53.10"/>
+<text class="ext-t" x="381.03" y="117.83" transform="rotate(-90 381.03 117.83)">7,66</text>
+<line class="guide" x1="36.83" y1="136.00" x2="28.17" y2="136.00"/>
+<line class="guide" x1="36.83" y1="97.17" x2="28.17" y2="97.17"/>
+<line class="guide" x1="91.83" y1="55.33" x2="28.17" y2="55.33"/>
+<line class="ext" x1="30.17" y1="136.00" x2="30.17" y2="97.17"/>
+<line class="ext tick" x1="29.27" y1="136.90" x2="31.07" y2="135.10"/>
+<line class="ext tick" x1="29.27" y1="98.07" x2="31.07" y2="96.27"/>
+<text class="ext-t" x="29.37" y="116.58" transform="rotate(-90 29.37 116.58)">2,33</text>
+<line class="ext" x1="30.17" y1="97.17" x2="30.17" y2="55.33"/>
+<line class="ext tick" x1="29.27" y1="98.07" x2="31.07" y2="96.27"/>
+<line class="ext tick" x1="29.27" y1="56.23" x2="31.07" y2="54.43"/>
+<text class="ext-t" x="29.37" y="76.25" transform="rotate(-90 29.37 76.25)">2,51</text>
+<g transform="translate(330 262)"><rect class="wall" x="0.00" y="0" width="16.67" height="1.6"/><rect class="win" x="16.67" y="0" width="16.67" height="1.6"/><rect class="wall" x="33.33" y="0" width="16.67" height="1.6"/><rect class="win" x="50.00" y="0" width="16.67" height="1.6"/><text class="ext-t" x="0.00" y="4.8">0</text><text class="ext-t" x="16.67" y="4.8">1</text><text class="ext-t" x="33.33" y="4.8">2</text><text class="ext-t" x="50.00" y="4.8">3</text><text class="ext-t" x="66.67" y="4.8">4 m</text></g>
+<g transform="translate(363 232) rotate(60)"><circle class="fix" r="8"/><path class="wall" d="M 0 -7 L 2.2 4 L 0 2.2 L -2.2 4 Z"/></g>
+<text class="name" x="372.96" y="227.45">N</text>
+<text class="title" x="38.00" y="22.00">Plano acotado de la vivienda</text>
+<text class="sub" x="38.00" y="28.00">Escala 1:60 en A3 · cotas en metros</text>
+<text class="th" x="38.00" y="214.00">Superficie útil (m²)</text>
+<text class="th r" x="102.00" y="214.00">Plano</text>
+<text class="th r" x="122.00" y="214.00">Medida</text>
+<line class="rule" x1="38" y1="215.7" x2="122" y2="215.7"/>
+<text class="td" x="38.00" y="219.00">Salón comedor cocina</text>
+<text class="td r" x="102.00" y="219.00">21,7</text>
+<text class="td r" x="122.00" y="219.00">21,69</text>
+<text class="td" x="38.00" y="224.00">Habitación 1</text>
+<text class="td r" x="102.00" y="224.00">13,2</text>
+<text class="td r" x="122.00" y="224.00">13,05</text>
+<text class="td" x="38.00" y="229.00">Habitación 2</text>
+<text class="td r" x="102.00" y="229.00">11,8</text>
+<text class="td r" x="122.00" y="229.00">11,69</text>
+<text class="td" x="38.00" y="234.00">Habitación 3</text>
+<text class="td r" x="102.00" y="234.00">10,4</text>
+<text class="td r" x="122.00" y="234.00">10,22</text>
+<text class="td" x="38.00" y="239.00">Baño 1</text>
+<text class="td r" x="102.00" y="239.00">3,5</text>
+<text class="td r" x="122.00" y="239.00">3,50</text>
+<text class="td" x="38.00" y="244.00">Baño 2</text>
+<text class="td r" x="102.00" y="244.00">3,7</text>
+<text class="td r" x="122.00" y="244.00">3,70</text>
+<text class="td" x="38.00" y="249.00">Pasillo</text>
+<text class="td r" x="102.00" y="249.00">6,4</text>
+<text class="td r" x="122.00" y="249.00">6,32</text>
+<text class="td" x="38.00" y="254.00">Recibidor</text>
+<text class="td r" x="102.00" y="254.00">2,0</text>
+<text class="td r" x="122.00" y="254.00">2,06</text>
+<text class="td" x="38.00" y="259.00">Lavadero</text>
+<text class="td r" x="102.00" y="259.00">1,1</text>
+<text class="td r" x="122.00" y="259.00">1,09</text>
+<text class="th" x="38.00" y="264.00">Total interior</text>
+<text class="th r" x="102.00" y="264.00">73,62</text>
+<text class="th r" x="122.00" y="264.00">73,32</text>
+<text class="td" x="38.00" y="269.00">Terraza cubierta</text>
+<text class="td r" x="102.00" y="269.00">16,9</text>
+<text class="td r" x="122.00" y="269.00">16,80</text>
+<text class="th" x="138.00" y="214.00">Huecos</text>
+<text class="th r" x="222.00" y="214.00">Ancho × alto</text>
+<line class="rule" x1="138" y1="215.7" x2="222" y2="215.7"/>
+<text class="th" x="138.00" y="219.00">P1</text>
+<text class="th r" x="222.00" y="219.00"></text>
+<text class="td" x="146.00" y="219.00">Puerta de entrada</text>
+<text class="td r" x="222.00" y="219.00">0,86 × 2,10</text>
+<text class="th" x="138.00" y="224.00">P2</text>
+<text class="th r" x="222.00" y="224.00"></text>
+<text class="td" x="146.00" y="224.00">Puerta de la habitación 1</text>
+<text class="td r" x="222.00" y="224.00">0,75 × 2,03</text>
+<text class="th" x="138.00" y="229.00">P3</text>
+<text class="th r" x="222.00" y="229.00"></text>
+<text class="td" x="146.00" y="229.00">Puerta del baño 1</text>
+<text class="td r" x="222.00" y="229.00">0,74 × 2,03</text>
+<text class="th" x="138.00" y="234.00">P4</text>
+<text class="th r" x="222.00" y="234.00"></text>
+<text class="td" x="146.00" y="234.00">Puerta del baño 2</text>
+<text class="td r" x="222.00" y="234.00">0,78 × 2,03</text>
+<text class="th" x="138.00" y="239.00">P5</text>
+<text class="th r" x="222.00" y="239.00"></text>
+<text class="td" x="146.00" y="239.00">Puerta de la habitación 3</text>
+<text class="td r" x="222.00" y="239.00">0,78 × 2,03</text>
+<text class="th" x="138.00" y="244.00">P6</text>
+<text class="th r" x="222.00" y="244.00"></text>
+<text class="td" x="146.00" y="244.00">Puerta de la habitación 2</text>
+<text class="td r" x="222.00" y="244.00">0,78 × 2,03</text>
+<text class="th" x="138.00" y="249.00">V1</text>
+<text class="th r" x="222.00" y="249.00"></text>
+<text class="td" x="146.00" y="249.00">Ventana de la habitación 1</text>
+<text class="td r" x="222.00" y="249.00">1,30 × 1,20</text>
+<text class="th" x="138.00" y="254.00">V2</text>
+<text class="th r" x="222.00" y="254.00"></text>
+<text class="td" x="146.00" y="254.00">Ventanal del salón</text>
+<text class="td r" x="222.00" y="254.00">2,34 × 2,10</text>
+<text class="th" x="138.00" y="259.00">V3</text>
+<text class="th r" x="222.00" y="259.00"></text>
+<text class="td" x="146.00" y="259.00">Ventana de la habitación 2</text>
+<text class="td r" x="222.00" y="259.00">1,30 × 1,20</text>
+<text class="th" x="138.00" y="264.00">V4</text>
+<text class="th r" x="222.00" y="264.00"></text>
+<text class="td" x="146.00" y="264.00">Ventana de la habitación 3</text>
+<text class="td r" x="222.00" y="264.00">1,30 × 1,20</text>
+<text class="th" x="238.00" y="214.00">Notas</text>
+<line class="rule" x1="238" y1="215.7" x2="316" y2="215.7"/>
+<text class="note" x="238.00" y="218.90">Medidas tomadas sobre la imagen del plano</text>
+<text class="note" x="238.00" y="223.20">comercial y ajustadas a los m² de cada estancia.</text>
+<text class="note" x="238.00" y="227.50">Margen aproximado: ± 3 cm.</text>
+<text class="note" x="238.00" y="229.70"></text>
+<text class="note" x="238.00" y="234.00">Son supuestas, porque el plano no las indica: las</text>
+<text class="note" x="238.00" y="238.30">alturas de puertas y ventanas, y la altura libre</text>
+<text class="note" x="238.00" y="242.60">(2,50 m; 2,40 m en baños y pasillo).</text>
+<text class="note" x="238.00" y="244.80"></text>
+<text class="note" x="238.00" y="249.10">Antes de encargar muebles a medida, hay que</text>
+<text class="note" x="238.00" y="253.40">medir en la vivienda.</text>
+<text class="note" x="238.00" y="255.60"></text>
+<text class="note" x="238.00" y="259.90">H horno · F frigorífico · LV lavavajillas · L lavadora</text></svg>

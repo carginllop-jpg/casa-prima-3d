@@ -154,6 +154,7 @@ h3 {
   place-items: center;
   width: 42px;
   height: 42px;
+  flex-shrink: 0;
   border-radius: 999px;
   border: 0;
   background: var(--panel);
@@ -1058,5 +1059,17 @@ button.brand:hover {
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;
+  }
+}
+
+/* Móvil: la barra superior cabe en una línea y las etiquetas no se pisan. */
+@media (max-width: 560px) {
+  .brand-name,
+  .badge-label {
+    display: none;
+  }
+  .room-label {
+    padding: 2px 7px;
+    font-size: 10.5px;
   }
 }
