@@ -138,6 +138,7 @@ export const FURNITURE: Placement[] = [
   { id: 'mesilla-2', label: 'Mesilla de noche de nogal claro con lámpara', type: 'nightstand', room: 'dormitorio2', x: 1.52, y: 15.22, rot: 90, w: 0.34, d: 0.36, solid: true },
   { id: 'lamina-2a', label: 'Lámina con marco de nogal claro', type: 'artwork', room: 'dormitorio2', x: 1.32, y: 15.9, rot: 90, w: 0.5, h: 0.66, z: 1.6, variant: 7, frame: 'nogal', mount: 'wall' },
   { id: 'lamina-2b', label: 'Lámina con marco de nogal claro', type: 'artwork', room: 'dormitorio2', x: 1.32, y: 14.54, rot: 90, w: 0.5, h: 0.66, z: 1.6, variant: 10, frame: 'nogal', mount: 'wall' },
+  { id: 'estante-hab2', label: 'Estante blanco fino', type: 'wallShelf', room: 'dormitorio2', x: 2.55, y: 16.8, rot: 0, w: 0.95, d: 0.2, z: 1.5, variant: 0, mount: 'wall' },
   { id: 'alfombra-hab2', label: 'Alfombra de lana', type: 'rug', room: 'dormitorio2', x: 2.55, y: 15.22, rot: 90, w: 2.9, d: 1.7, variant: 'wool' },
   { id: 'cortinas-hab2', label: 'Cortinas de lino blanco roto, del techo al suelo, con riel blanco', type: 'curtains', variant: 'techo', room: 'dormitorio2', x: 3.65, y: 15.35, rot: -90, w: 1.9, h: 2.5, mount: 'wall' },
   { id: 'sansevieria-hab2', label: 'Sansevieria con maceta', type: 'plant', room: 'dormitorio2', x: 3.44, y: 13.76, w: 0.3, d: 0.3, variant: 'snake', solid: true },

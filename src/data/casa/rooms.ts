@@ -29,7 +29,7 @@ export const ROOMS: RoomInfo[] = [
     views: [
       { label: 'Pared de la TV', pos: [5.75, 2.75, 1.5], look: [3.45, 1.2, 1.1] },
       { label: 'Sofá', pos: [3.75, 0.45, 1.5], look: [6.0, 1.9, 1.0] },
-      { label: 'Hacia la terraza', pos: [4.15, 3.3, 1.6], look: [4.9, -0.6, 1.1] },
+      { label: 'Hacia la terraza', pos: [4.45, 3.35, 1.55], look: [4.65, -0.6, 1.05] },
     ],
     downlights: [
       [4.1, 0.7],
@@ -259,7 +259,7 @@ export const ROOMS: RoomInfo[] = [
       [2.6, 8.9],
     ],
     nightLight: [2.6, 6.6, 2.1],
-    labelAt: [2.62, 6.9],
+    labelAt: [2.62, 5.75],
   },
   {
     id: 'recibidor',

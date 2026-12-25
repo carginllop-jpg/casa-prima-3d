@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { useMemo, useRef } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber';
 import { HEIGHTS } from '../data/common';
 import type { HomeData, Rect, RoomId, WallDef, WallFinish } from '../data/types';
@@ -30,7 +30,7 @@ function finishAt(home: HomeData, x: number, y: number): WallFinish {
  * otro tabique (un muro que llega en T), se toma el acabado que más se repite a lo largo de la cara:
  * así no sale la textura de fachada en un muro interior.
  */
-function faceFinish(home: HomeData, ax: number, ay: number, bx: number, by: number): WallFinish {
+function faceFinish(home: HomeData, ax: number, ay: number, bx: number, by: number, exterior = false): WallFinish {
   const mx = (ax + bx) / 2;
   const my = (ay + by) / 2;
   if (roomAt(home, mx, my)) return finishAt(home, mx, my);
@@ -39,7 +39,8 @@ function faceFinish(home: HomeData, ax: number, ay: number, bx: number, by: numb
     const id = roomAt(home, ax + (bx - ax) * k, ay + (by - ay) * k);
     if (id) count.set(home.rooms[id].walls, (count.get(home.rooms[id].walls) ?? 0) + 1);
   }
-  let best: WallFinish = 'facade';
+  // Una cara de tabique que no da a ninguna estancia (la jamba de un hueco) va pintada.
+  let best: WallFinish = exterior ? 'facade' : 'paint';
   let most = 0;
   for (const [f, n] of count) if (n > most) [best, most] = [f, n];
   return best;
@@ -162,12 +163,12 @@ function buildWalls(home: HomeData, mats: Mats): BuiltWall[] {
       const r = p.rect;
       const c = rectCenter(r);
       const keys: FaceKey[] = [
-        faceFinish(home, r.x1 + eps, r.y0, r.x1 + eps, r.y1), // +x
-        faceFinish(home, r.x0 - eps, r.y0, r.x0 - eps, r.y1), // −x
+        faceFinish(home, r.x1 + eps, r.y0, r.x1 + eps, r.y1, wall.exterior), // +x
+        faceFinish(home, r.x0 - eps, r.y0, r.x0 - eps, r.y1, wall.exterior), // −x
         p.h1 >= H - 1e-3 ? 'cap' : 'paint', // +y (arriba)
         'paint', // −y (abajo)
-        faceFinish(home, r.x0, r.y0 - eps, r.x1, r.y0 - eps), // +z mundo = −y plano
-        faceFinish(home, r.x0, r.y1 + eps, r.x1, r.y1 + eps), // −z mundo = +y plano
+        faceFinish(home, r.x0, r.y0 - eps, r.x1, r.y0 - eps, wall.exterior), // +z mundo = −y plano
+        faceFinish(home, r.x0, r.y1 + eps, r.x1, r.y1 + eps, wall.exterior), // −z mundo = +y plano
       ];
       // Cara inferior de un dintel dentro de un baño: piedra.
       if (p.lintel && (keys[0] === 'stone' || keys[1] === 'stone' || keys[4] === 'stone' || keys[5] === 'stone')) keys[3] = 'stone';
@@ -404,7 +405,14 @@ function Slab({ r, y0, y1, bottom, rest }: { r: Rect; y0: number; y1: number; bo
 
 export function Ceilings() {
   const mats = getMats();
-  const showCeiling = useStore((s) => s.showCeiling);
+  const wanted = useStore((s) => s.showCeiling);
+  // En las vistas desde dentro de una estancia, el techo se pone solo.
+  const [inside, setInside] = useState(false);
+  useFrame(({ camera }) => {
+    const now = camera.position.y < 2.3;
+    if (now !== inside) setInside(now);
+  });
+  const showCeiling = wanted || inside;
   const isolate = useStore((s) => s.isolate);
   const selected = useStore((s) => s.selectedRoom);
   const mode = useStore((s) => s.mode);

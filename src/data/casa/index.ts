@@ -9,7 +9,7 @@ export const CASA: HomeData = {
   id: 'casa',
   name: 'Toda la casa',
   subtitle: '3 habitaciones · 2 baños · terraza cubierta',
-  totalArea: '73,6 m²',
+  totalArea: '73,6\u00a0m²',
   aboveStreet: ABOVE_STREET,
   walls: WALLS,
   pillars: PILLARS,
