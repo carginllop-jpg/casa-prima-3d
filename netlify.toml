@@ -1,0 +1,8 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Las cabeceras (caché y seguridad) están en public/_headers, que también entiende Cloudflare Pages.
