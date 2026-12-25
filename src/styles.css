@@ -1077,3 +1077,11 @@ button.brand:hover {
     font-size: 10.5px;
   }
 }
+
+/* Enlaces con aspecto de botón. */
+a.btn {
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
