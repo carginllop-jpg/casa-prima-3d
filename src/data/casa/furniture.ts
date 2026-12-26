@@ -11,23 +11,15 @@
 import type { ExtraItem, Placement } from '../types';
 import { facing } from '../common';
 
-/** Mesa del comedor, arrimada a la medianera como en el plano: deja 1,03 m de paso hacia la terraza. */
-const TABLE = { x: 5.29, y: 4.05, w: 1.7, d: 0.88 };
-const chair = (id: string, x: number, side: 1 | -1): Placement => ({
-  id,
-  type: 'diningChair',
-  label: 'Silla de comedor de nogal claro',
-  room: 'comedor',
-  x,
-  y: TABLE.y + side * 0.63,
-  rot: side > 0 ? 0 : 180,
-  w: 0.46,
-  d: 0.5,
-  solid: true,
-});
+/** Mesa redonda del comedor y sus cuatro sillas, en diagonal: deja más de 1 m de paso hacia la terraza. */
+const TABLE = { x: 5.3, y: 3.68, w: 1.05 };
+const chair = (id: string, dx: number, dy: number): Placement => {
+  const [x, y] = [TABLE.x + dx, TABLE.y + dy];
+  return { id, type: 'diningChair', label: 'Silla de comedor de nogal claro', room: 'comedor', x, y, rot: facing(x, y, TABLE.x, TABLE.y), w: 0.46, d: 0.5, solid: true };
+};
 
-/** Mesa redonda de la terraza y sus cuatro sillas, en diagonal. */
-const OUT: [number, number] = [5.28, -1.43];
+/** Mesa redonda de la terraza y sus cuatro sillas, en diagonal, en la parte ancha. */
+const OUT: [number, number] = [1.1, -1.42];
 const outChair = (id: string, dx: number, dy: number): Placement => {
   const [x, y] = [OUT[0] + dx, OUT[1] + dy];
   return { id, type: 'bistroChair', label: 'Silla de teca', room: 'terraza', x, y, rot: facing(x, y, OUT[0], OUT[1]), w: 0.44, d: 0.48, solid: true };
@@ -83,17 +75,24 @@ export const FURNITURE: Placement[] = [
   { id: 'potus-colgante', label: 'Potus colgante', type: 'hangingPlant', room: 'salon', x: 5.55, y: 0.4, mount: 'ceiling' },
 
   // ── Comedor ────────────────────────────────────────────────────────────
-  { id: 'mesa-comedor', label: 'Mesa de comedor de nogal claro para seis', type: 'diningTable', variant: 'rect', room: 'comedor', x: TABLE.x, y: TABLE.y, rot: 0, w: TABLE.w, d: TABLE.d, solid: true },
-  ...[4.77, 5.29, 5.81].flatMap((x, i) => [chair(`silla-${2 * i + 1}`, x, 1), chair(`silla-${2 * i + 2}`, x, -1)]),
+  { id: 'mesa-comedor', label: 'Mesa de comedor redonda de nogal claro para cuatro', type: 'diningTable', room: 'comedor', x: TABLE.x, y: TABLE.y, rot: 0, w: TABLE.w, d: TABLE.w, solid: true },
+  chair('silla-1', -0.48, -0.48),
+  chair('silla-2', 0.48, -0.48),
+  chair('silla-3', 0.48, 0.48),
+  chair('silla-4', -0.48, 0.48),
   { id: 'colgante-comedor', label: 'Lámpara de papel, esfera aplastada de 62 cm', type: 'pendant', variant: 'paper', room: 'comedor', x: TABLE.x, y: TABLE.y, mount: 'ceiling' },
   { id: 'cuadro-comedor', label: 'Lámina con marco de nogal claro', type: 'artwork', room: 'comedor', x: 6.16, y: TABLE.y, rot: -90, w: 0.8, h: 0.6, z: 1.55, variant: 9, frame: 'nogal', mount: 'wall' },
   { id: 'estante-1', label: 'Estante blanco fino', type: 'wallShelf', room: 'comedor', x: 3.41, y: 3.86, rot: 90, w: 0.95, d: 0.2, z: 1.4, variant: 0, mount: 'wall' },
   { id: 'estante-2', label: 'Estante blanco fino', type: 'wallShelf', room: 'comedor', x: 3.41, y: 3.86, rot: 90, w: 0.95, d: 0.2, z: 1.86, variant: 1, mount: 'wall' },
+  { id: 'ficus-comedor', label: 'Ficus estrecho con maceta', type: 'plant', room: 'comedor', x: 3.61, y: 5.38, rot: 0, w: 0.32, d: 0.32, variant: 'slim', solid: true },
 
   // ── Cocina ─────────────────────────────────────────────────────────────
   { id: 'balda-cocina-1', label: 'Balda de nogal claro con vajilla', type: 'wallShelf', room: 'cocina', x: 6.16, y: 6.08, rot: -90, w: 1.24, d: 0.24, z: 1.47, variant: 'vajilla', mount: 'wall' },
   { id: 'balda-cocina-2', label: 'Balda de nogal claro con potus', type: 'wallShelf', room: 'cocina', x: 6.16, y: 6.08, rot: -90, w: 1.24, d: 0.24, z: 1.9, variant: 'libros', mount: 'wall' },
   { id: 'aromaticas', label: 'Macetas de aromáticas', type: 'plant', room: 'cocina', x: 5.9, y: 5.68, rot: -90, z: 0.9, w: 0.36, d: 0.12, variant: 'herbs' },
+  // Dos taburetes en la barra de la península, del lado del comedor.
+  { id: 'taburete-1', label: 'Taburete alto de teca y metal negro', type: 'barStool', room: 'cocina', x: 5.23, y: 5.02, w: 0.36, d: 0.36, solid: true },
+  { id: 'taburete-2', label: 'Taburete alto de teca y metal negro', type: 'barStool', room: 'cocina', x: 5.84, y: 5.02, w: 0.36, d: 0.36, solid: true },
 
   // ── Habitación 1 ───────────────────────────────────────────────────────
   { id: 'cama-160', label: 'Cama de roble para colchón de 1,60', type: 'bed', room: 'dormitorio1', x: 1.01, y: 1.75, rot: 90, w: 1.7, d: 1.98, variant: 'oak', solid: true },
@@ -105,6 +104,7 @@ export const FURNITURE: Placement[] = [
   { id: 'alfombra-hab1', label: 'Alfombra de lana', type: 'rug', room: 'dormitorio1', x: 1.42, y: 1.75, rot: 90, w: 2.5, d: 1.7, variant: 'wool' },
   { id: 'cortinas-hab1', label: 'Cortinas de lino blanco roto, del techo al suelo, con riel blanco', type: 'curtains', variant: 'techo', room: 'dormitorio1', x: 1.36, y: 0, rot: 180, w: 2.0, h: 2.5, mount: 'wall' },
   { id: 'kentia-hab1', label: 'Kentia con maceta', type: 'plant', room: 'dormitorio1', x: 0.34, y: 3.4, w: 0.38, d: 0.38, variant: 'palm', solid: true },
+  { id: 'potus-hab1', label: 'Potus colgante', type: 'hangingPlant', room: 'dormitorio1', x: 2.54, y: 0.26, mount: 'ceiling' },
 
   // ── Baño 1 ─────────────────────────────────────────────────────────────
   { id: 'alfombrilla-bano1', label: 'Alfombrilla de baño de algodón marrón', type: 'bathMat', room: 'bano1', x: 1.18, y: 5.2, rot: 0, w: 0.7, d: 0.5 },
@@ -124,6 +124,7 @@ export const FURNITURE: Placement[] = [
   gallery('galeria-4', 8.2, 19),
   { id: 'focos-galeria', label: 'Carril negro con cuatro focos orientables', type: 'trackLight', room: 'distribuidor', x: 2.58, y: 7.15, rot: -90, w: 2.7, variant: 0, mount: 'ceiling' },
   { id: 'alfombra-pasillo', label: 'Alfombra de pasillo de yute', type: 'rug', room: 'distribuidor', x: 2.6, y: 7.0, rot: 0, w: 0.6, d: 3.4, variant: 'jute' },
+  { id: 'potus-pasillo', label: 'Potus con maceta', type: 'plant', room: 'distribuidor', x: 1.86, y: 5.86, z: 0.8, w: 0.2, d: 0.2, variant: 'trailing' },
 
   // ── Recibidor ──────────────────────────────────────────────────────────
   { id: 'perchero-recibidor', label: 'Perchero de pared de roble', type: 'coatHooks', room: 'recibidor', x: 1.61, y: 9.59, rot: 90, w: 0.42, z: 1.65, mount: 'wall' },
@@ -142,6 +143,7 @@ export const FURNITURE: Placement[] = [
   { id: 'alfombra-hab2', label: 'Alfombra de lana', type: 'rug', room: 'dormitorio2', x: 2.55, y: 15.22, rot: 90, w: 2.9, d: 1.7, variant: 'wool' },
   { id: 'cortinas-hab2', label: 'Cortinas de lino blanco roto, del techo al suelo, con riel blanco', type: 'curtains', variant: 'techo', room: 'dormitorio2', x: 3.65, y: 15.35, rot: -90, w: 1.9, h: 2.5, mount: 'wall' },
   { id: 'sansevieria-hab2', label: 'Sansevieria con maceta', type: 'plant', room: 'dormitorio2', x: 3.44, y: 13.76, w: 0.3, d: 0.3, variant: 'snake', solid: true },
+  { id: 'potus-hab2', label: 'Potus colgante', type: 'hangingPlant', room: 'dormitorio2', x: 3.4, y: 16.52, mount: 'ceiling' },
   { id: 'lamina-paso-hab2-a', label: 'Lámina con marco de nogal claro', type: 'artwork', room: 'dormitorio2', x: 2.95, y: 12.2, rot: -90, w: 0.42, h: 0.58, z: 1.52, variant: 8, frame: 'nogal', mount: 'wall' },
   { id: 'lamina-paso-hab2-b', label: 'Lámina con marco de nogal claro', type: 'artwork', room: 'dormitorio2', x: 2.95, y: 12.78, rot: -90, w: 0.42, h: 0.58, z: 1.52, variant: 6, frame: 'nogal', mount: 'wall' },
 
@@ -155,6 +157,7 @@ export const FURNITURE: Placement[] = [
   { id: 'silla-trabajo', label: 'Silla de escritorio', type: 'officeChair', room: 'dormitorio3', x: 5.07, y: 12.45, rot: 180, w: 0.58, d: 0.58, solid: true },
   { id: 'estor-hab3', label: 'Estor enrollable de lino blanco roto', type: 'rollerBlind', variant: 'blanco', room: 'dormitorio3', x: 5.07, y: 13.28, rot: 0, w: 1.4, h: 0.45, z: 1.97, mount: 'wall' },
   { id: 'ficus-hab3', label: 'Ficus pequeño con maceta', type: 'plant', room: 'dormitorio3', x: 3.93, y: 13.0, w: 0.36, d: 0.36, variant: 'medium', solid: true },
+  { id: 'sansevieria-hab3', label: 'Sansevieria con maceta', type: 'plant', room: 'dormitorio3', x: 5.99, y: 13.1, w: 0.3, d: 0.3, variant: 'snake', solid: true },
 
   // ── Terraza ────────────────────────────────────────────────────────────
   { id: 'mesa-terraza', label: 'Mesa redonda de teca para cuatro', type: 'bistroTable', room: 'terraza', x: OUT[0], y: OUT[1], w: 0.95, d: 0.95, solid: true },
@@ -163,11 +166,11 @@ export const FURNITURE: Placement[] = [
   outChair('silla-terraza-3', 0.5, 0.5),
   outChair('silla-terraza-4', -0.5, 0.5),
   { id: 'lampara-terraza', label: 'Lamparita de piedra', type: 'tableLamp', room: 'terraza', x: OUT[0], y: OUT[1], z: 0.75 },
-  // Dos butacas y una mesita bajo la ventana de la habitación 1, como en el plano.
-  { id: 'butaca-terraza-1', label: 'Butaca de teca con cojines de lino', type: 'loungeChair', variant: 'teca', room: 'terraza', x: 2.78, y: -0.95, rot: 12, w: 0.72, d: 0.78, solid: true },
-  { id: 'butaca-terraza-2', label: 'Butaca de teca con cojines de lino', type: 'loungeChair', variant: 'teca', room: 'terraza', x: 0.92, y: -0.95, rot: -12, w: 0.72, d: 0.78, solid: true },
-  { id: 'mesita-terraza', label: 'Mesita auxiliar de exterior', type: 'sideTable', room: 'terraza', x: 1.85, y: -0.95, solid: true },
-  { id: 'alfombra-terraza', label: 'Alfombra de fibra para exterior', type: 'rug', room: 'terraza', x: 1.85, y: -1.2, rot: 0, w: 3.0, d: 1.5, variant: 'jute' },
+  // Dos butacas y una mesita ante la hoja fija del ventanal: la hoja practicable queda libre.
+  { id: 'butaca-terraza-1', label: 'Butaca de teca con cojines de lino', type: 'loungeChair', variant: 'teca', room: 'terraza', x: 5.79, y: -0.87, rot: -8, w: 0.72, d: 0.78, solid: true },
+  { id: 'butaca-terraza-2', label: 'Butaca de teca con cojines de lino', type: 'loungeChair', variant: 'teca', room: 'terraza', x: 4.97, y: -0.87, rot: 8, w: 0.72, d: 0.78, solid: true },
+  { id: 'mesita-terraza', label: 'Mesita auxiliar de exterior', type: 'sideTable', room: 'terraza', x: 5.38, y: -1.68, solid: true },
+  { id: 'alfombra-terraza', label: 'Alfombra de fibra para exterior', type: 'rug', room: 'terraza', x: 5.2, y: -1.2, rot: 0, w: 2.0, d: 1.5, variant: 'jute' },
   { id: 'guirnalda', label: 'Guirnalda de bombillas de luz cálida', type: 'stringLights', room: 'terraza', x: 2.41, y: -2.12, rot: 0, w: 7.3, mount: 'ceiling' },
   { id: 'farol-1', label: 'Farol negro con vela', type: 'lantern', room: 'terraza', x: 0.1, y: -0.62, w: 0.22, d: 0.22, h: 0.42, solid: true },
   { id: 'farol-2', label: 'Farol negro con vela', type: 'lantern', room: 'terraza', x: 2.18, y: -2.52, w: 0.18, d: 0.18, h: 0.3, solid: true },
@@ -176,9 +179,16 @@ export const FURNITURE: Placement[] = [
   { id: 'kentia-terraza', label: 'Kentia con maceta', type: 'plant', room: 'terraza', x: -1.05, y: -0.72, w: 0.38, d: 0.38, variant: 'palm', solid: true },
   { id: 'jardinera', label: 'Jardinera con gramíneas', type: 'planter', room: 'terraza', x: 0.55, y: -2.56, rot: 180, w: 1.2, d: 0.28, solid: true },
   { id: 'lavanda', label: 'Lavanda con maceta', type: 'plant', room: 'terraza', x: 1.6, y: -2.5, w: 0.38, d: 0.38, variant: 'lavender', solid: true },
-  { id: 'sansevieria-terraza', label: 'Sansevieria con maceta', type: 'plant', room: 'terraza', x: 6.07, y: -0.52, w: 0.3, d: 0.3, variant: 'snake', solid: true },
+  { id: 'sansevieria-terraza', label: 'Sansevieria con maceta', type: 'plant', room: 'terraza', x: 3.5, y: -0.56, w: 0.3, d: 0.3, variant: 'snake', solid: true },
   { id: 'jardinera-barandilla-1', label: 'Jardinera de barandilla', type: 'plant', room: 'terraza', x: 3.2, y: -2.4, rot: 180, w: 0.8, d: 0.2, z: 0.92, variant: 'railBox', mount: 'wall' },
   { id: 'jardinera-barandilla-2', label: 'Jardinera de barandilla', type: 'plant', room: 'terraza', x: 4.1, y: -2.4, rot: 180, w: 0.8, d: 0.2, z: 0.92, variant: 'railBox', mount: 'wall' },
+  { id: 'jardinera-barandilla-3', label: 'Jardinera de barandilla', type: 'plant', room: 'terraza', x: 5.0, y: -2.4, rot: 180, w: 0.8, d: 0.2, z: 0.92, variant: 'railBox', mount: 'wall' },
+  { id: 'platanera-terraza', label: 'Platanera con maceta', type: 'plant', room: 'terraza', x: 5.98, y: -2.08, w: 0.32, d: 0.32, variant: 'banana', solid: true },
+  { id: 'jazmin-2', label: 'Jazmín con celosía', type: 'plant', room: 'terraza', x: -0.72, y: -0.35, rot: 0, w: 0.55, d: 0.25, variant: 'climber', mount: 'wall', solid: true },
+  { id: 'ficus-terraza', label: 'Ficus grande con maceta', type: 'plant', room: 'terraza', x: 2.72, y: -0.66, w: 0.44, d: 0.44, variant: 'large', solid: true },
+  { id: 'jardinera-2', label: 'Jardinera con gramíneas', type: 'planter', room: 'terraza', x: -0.42, y: -2.56, rot: 180, w: 0.7, d: 0.28, solid: true },
+  { id: 'potus-terraza-1', label: 'Potus colgante', type: 'hangingPlant', room: 'terraza', x: 3.3, y: -2.1, mount: 'ceiling' },
+  { id: 'potus-terraza-2', label: 'Potus colgante', type: 'hangingPlant', room: 'terraza', x: 2.1, y: -2.45, mount: 'ceiling' },
   { id: 'aplique-terraza-1', label: 'Aplique negro de luz arriba y abajo', type: 'sconce', variant: 'doble', room: 'terraza', x: 3.4, y: -0.35, rot: 0, z: 1.9, mount: 'wall' },
   { id: 'aplique-terraza-2', label: 'Aplique negro de luz arriba y abajo', type: 'sconce', variant: 'doble', room: 'terraza', x: 0.3, y: -0.35, rot: 0, z: 1.9, mount: 'wall' },
 ];

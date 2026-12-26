@@ -18,9 +18,9 @@ describe('Lista de muebles', () => {
 
   it('agrupa las piezas iguales y separa las que tienen otro producto', () => {
     const chairs = (h: HomeData) => furnitureByRoom(h).find((r) => r.room === 'comedor')!.items.filter((i) => i.label.startsWith('Silla'));
-    expect(chairs(CASA).map((i) => i.qty)).toEqual([6]);
+    expect(chairs(CASA).map((i) => i.qty)).toEqual([4]);
     const furniture = CASA.furniture.map((p) => (p.id === 'silla-1' ? { ...p, product: { name: 'Silla', shop: 'Tienda', url: 'https://example.com/silla' } } : p));
-    expect(chairs({ ...CASA, furniture }).map((i) => i.qty).sort()).toEqual([1, 5]);
+    expect(chairs({ ...CASA, furniture }).map((i) => i.qty).sort()).toEqual([1, 3]);
   });
 
   it('solo enlaza páginas https', () => {

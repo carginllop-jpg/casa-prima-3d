@@ -166,7 +166,8 @@ label(3.4, -1.38, 'Terraza cubierta', ['terraza']);
 // ── Cotas interiores ──
 const d = dim;
 d(3.41, 0.32, 6.16, 0.32); // salón, ancho
-d(3.77, 5.24, 5.54, 5.24); // cocina, entre columnas y encimera
+d(3.77, 6.5, 5.54, 6.5); // cocina, entre columnas y encimera
+d(3.77, 5.74, 4.94, 5.74); // paso junto a la península
 d(0, 0.3, 2.74, 0.3); // hab. 1, ancho
 d(0.45, 0, 0.45, 3.76); // hab. 1, largo
 d(2.74, 0.82, 3.33, 0.82); // armario hab. 1

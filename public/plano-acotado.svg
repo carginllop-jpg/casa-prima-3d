@@ -38,8 +38,6 @@ text{paint-order:stroke;stroke-linejoin:round}.name,.area,.dim-t,.ext-t{stroke:#
 <rect class="room" x="106.83" y="97.33" width="31.17" height="9.50" data-id="dormitorio3"/>
 <rect class="terr" x="326.00" y="118.33" width="39.83" height="63.33" data-id="terraza"/>
 <rect class="terr" x="326.00" y="54.00" width="33.33" height="64.33" data-id="terraza"/>
-<rect class="fix" x="219.33" y="55.33" width="10.00" height="10.33" />
-<text class="tag" x="224.33" y="61.30">LV</text>
 <rect class="fix" x="208.50" y="55.33" width="10.83" height="10.33" />
 <rect class="fix" x="210.92" y="58.10" width="6" height="4.8" rx="0.8"/>
 <rect class="fix" x="198.50" y="55.33" width="10.00" height="10.33" />
@@ -55,6 +53,9 @@ text{paint-order:stroke;stroke-linejoin:round}.name,.area,.dim-t,.ext-t{stroke:#
 <text class="tag" x="219.92" y="101.30">H</text>
 <rect class="fix" x="204.67" y="95.50" width="10.17" height="10.00" />
 <text class="tag" x="209.75" y="101.30">F</text>
+<rect class="fix" x="219.33" y="65.67" width="10.33" height="10.00" />
+<text class="tag" x="224.50" y="71.47">LV</text>
+<rect class="fix" x="219.33" y="55.33" width="10.33" height="10.33" />
 <rect class="fix" x="280.83" y="102.50" width="30.50" height="9.83" />
 <line class="dash" x1="311.33" y1="107.42" x2="280.83" y2="107.42"/>
 <rect class="fix" x="250.50" y="102.50" width="30.33" height="9.83" />
@@ -198,10 +199,14 @@ text{paint-order:stroke;stroke-linejoin:round}.name,.area,.dim-t,.ext-t{stroke:#
 <line class="dim tick" x1="313.93" y1="102.07" x2="315.73" y2="100.27"/>
 <line class="dim tick" x1="313.93" y1="56.23" x2="315.73" y2="54.43"/>
 <text class="dim-t" x="314.03" y="78.25" transform="rotate(-90 314.03 78.25)">2,75</text>
-<line class="dim" x1="232.83" y1="95.17" x2="232.83" y2="65.67"/>
-<line class="dim tick" x1="231.93" y1="96.07" x2="233.73" y2="94.27"/>
-<line class="dim tick" x1="231.93" y1="66.57" x2="233.73" y2="64.77"/>
-<text class="dim-t" x="232.03" y="80.42" transform="rotate(-90 232.03 80.42)">1,77</text>
+<line class="dim" x1="211.83" y1="95.17" x2="211.83" y2="65.67"/>
+<line class="dim tick" x1="210.93" y1="96.07" x2="212.73" y2="94.27"/>
+<line class="dim tick" x1="210.93" y1="66.57" x2="212.73" y2="64.77"/>
+<text class="dim-t" x="211.03" y="80.42" transform="rotate(-90 211.03 80.42)">1,77</text>
+<line class="dim" x1="224.50" y1="95.17" x2="224.50" y2="75.67"/>
+<line class="dim tick" x1="223.60" y1="96.07" x2="225.40" y2="94.27"/>
+<line class="dim tick" x1="223.60" y1="76.57" x2="225.40" y2="74.77"/>
+<text class="dim-t" x="223.70" y="85.42" transform="rotate(-90 223.70 85.42)">1,17</text>
 <line class="dim" x1="315.17" y1="158.00" x2="315.17" y2="112.33"/>
 <line class="dim tick" x1="314.27" y1="158.90" x2="316.07" y2="157.10"/>
 <line class="dim tick" x1="314.27" y1="113.23" x2="316.07" y2="111.43"/>

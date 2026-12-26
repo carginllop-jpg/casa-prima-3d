@@ -28,7 +28,7 @@ Se han tomado sobre la imagen del plano comercial, con su escala gráfica, y se 
 
 **Supuesto, porque el plano no lo indica:** altura libre (2,50 m; 2,40 m en baños y pasillo), alturas de puertas y ventanas, altura de la planta sobre la calle y todos los acabados.
 
-**Cambios respecto al plano:** en la habitación 3 se propone una cama de 1,35 y un escritorio en lugar de dos camas, y el lavadero se ve abierto, sin su puerta plegable.
+**Cambios respecto al plano:** la cocina gana una península con barra, la mesa del comedor es redonda y la terraza lleva la mesa en la parte ancha y las butacas ante el ventanal; en la habitación 3 se propone una cama de 1,35 y un escritorio en lugar de dos camas, y el lavadero se ve abierto, sin su puerta plegable.
 
 Antes de encargar muebles a medida, hay que medir en la vivienda.
 

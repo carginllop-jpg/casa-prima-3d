@@ -110,7 +110,7 @@ describe('Distribución del plano', () => {
   const rect = (id: string) => footprint(get(id));
 
   it('el paso del pasillo a la terraza deja ≥ 0,95 m junto a la mesa y ≥ 0,65 m junto a la mesa de centro', () => {
-    expect(rect('mesa-comedor').x0 - 3.41).toBeGreaterThanOrEqual(0.95);
+    for (const p of CASA.furniture.filter((q) => q.room === 'comedor' && /^(mesa|silla)-/.test(q.id))) expect(footprint(p).x0 - 3.41, p.id).toBeGreaterThanOrEqual(0.95);
     expect(rect('mesa-centro').x0 - rect('mueble-tv').x1).toBeGreaterThanOrEqual(0.65);
   });
 
@@ -125,6 +125,19 @@ describe('Distribución del plano', () => {
   it('en la cocina quedan ≥ 1,2 m entre las columnas y el fregadero', () => {
     const [sink, , columns] = kitchenRects(CASA);
     expect(sink.x0 - columns.x1).toBeGreaterThanOrEqual(1.2);
+  });
+
+  it('la península deja ≥ 1 m de paso y sus taburetes no tocan las sillas del comedor', () => {
+    const [, , columns, bar] = kitchenRects(CASA);
+    expect(bar.x0 - columns.x1).toBeGreaterThanOrEqual(1);
+    const stools = CASA.furniture.filter((p) => p.type === 'barStool');
+    expect(stools.length).toBe(2);
+    const chairs = Math.max(...CASA.furniture.filter((p) => p.type === 'diningChair').map((p) => footprint(p).y1));
+    for (const s of stools) expect(footprint(s).y0 - chairs).toBeGreaterThanOrEqual(0.25);
+  });
+
+  it('la hoja practicable del ventanal deja ≥ 0,75 m libres hasta las butacas', () => {
+    for (const p of CASA.furniture.filter((q) => /^butaca-terraza/.test(q.id))) expect(footprint(p).x0 - 3.78, p.id).toBeGreaterThanOrEqual(0.75);
   });
 
   it('las cortinas cuelgan del techo de su estancia', () => {
